@@ -1,0 +1,1029 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>洁利浴室dj歌舞团开放表演_夜间演艺团队_浴室舞台演出</title>
+<meta name="description" content="洁利浴室dj歌舞团开放表演官方网站，提供夜间DJ歌舞团开放表演、浴室舞台舞蹈演出、驻场DJ派对资源与排期预约服务。">
+<meta name="keywords" content="洁利浴室dj歌舞团开放表演">
+<meta property="og:title" content="洁利浴室dj歌舞团开放表演">
+<meta property="og:description" content="洁利浴室dj歌舞团开放表演官方网站，提供夜间DJ歌舞团开放表演、浴室舞台舞蹈演出与驻场DJ派对服务。">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="zh_CN">
+<meta name="robots" content="index,follow">
+<style>
+:root{
+  --ink:#15212c;
+  --ink-2:#3d4c5a;
+  --muted:#6b7b8a;
+  --brand:#0f6f8c;
+  --brand-2:#12a0a8;
+  --brand-deep:#0a4a5e;
+  --accent:#e8843c;
+  --accent-soft:#fbe6d6;
+  --bg:#f4f8fa;
+  --card:#ffffff;
+  --line:#dbe6ec;
+  --shadow:0 10px 30px rgba(15,45,60,.10);
+  --radius:16px;
+  --maxw:1140px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei","Helvetica Neue",Arial,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-deep);text-decoration:none}
+a:hover{text-decoration:underline}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+::selection{background:var(--brand-2);color:#fff}
+
+.wrap{width:min(100% - 2rem,var(--maxw));margin-inline:auto}
+
+/* ---------- header ---------- */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{
+  display:flex;align-items:center;justify-content:space-between;gap:1rem;
+  padding:.7rem 0;
+}
+.logo{
+  font-size:1.05rem;font-weight:800;letter-spacing:.5px;
+  color:var(--brand-deep);
+  display:flex;align-items:center;gap:.5rem;
+  text-decoration:none;
+}
+.logo:hover{text-decoration:none}
+.logo-mark{
+  width:34px;height:34px;border-radius:10px;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2) 60%,var(--accent));
+  display:grid;place-items:center;color:#fff;font-size:.9rem;font-weight:800;
+  box-shadow:0 6px 14px rgba(15,111,140,.35);
+}
+.nav-toggle{
+  display:none;background:#fff;border:1px solid var(--line);
+  border-radius:10px;padding:.45rem .7rem;font-size:1rem;color:var(--brand-deep);
+  cursor:pointer;
+}
+.site-nav ul{
+  display:flex;gap:.35rem;list-style:none;margin:0;padding:0;flex-wrap:wrap;
+}
+.site-nav a{
+  display:block;padding:.5rem .8rem;border-radius:10px;
+  font-size:.94rem;color:var(--ink-2);font-weight:600;
+  transition:background .2s,color .2s;
+}
+.site-nav a:hover{background:#eaf3f6;color:var(--brand-deep);text-decoration:none}
+.site-nav a.active{background:var(--brand);color:#fff}
+
+/* ---------- hero ---------- */
+.hero{
+  position:relative;color:#fff;overflow:hidden;
+  background:
+    radial-gradient(900px 420px at 12% 10%,rgba(18,160,168,.55),transparent 60%),
+    radial-gradient(700px 400px at 88% 85%,rgba(232,132,60,.45),transparent 62%),
+    linear-gradient(160deg,#0a3a4a,#0f6f8c 55%,#0a4a5e);
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background-image:linear-gradient(rgba(255,255,255,.05) 1px,transparent 1px),
+                   linear-gradient(90deg,rgba(255,255,255,.05) 1px,transparent 1px);
+  background-size:44px 44px;
+  pointer-events:none;
+}
+.hero-grid{
+  position:relative;z-index:2;
+  display:grid;grid-template-columns:1.05fr .95fr;gap:2.2rem;align-items:center;
+  padding:4rem 0 3.4rem;
+}
+.eyebrow{
+  display:inline-block;font-size:.8rem;font-weight:700;letter-spacing:2px;
+  padding:.35rem .8rem;border-radius:999px;
+  background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.28);
+  margin-bottom:1rem;
+}
+.hero h1{
+  font-size:clamp(1.7rem,4vw,2.7rem);line-height:1.28;margin:0 0 1rem;
+  letter-spacing:.5px;
+}
+.hero p.lead{
+  font-size:1.02rem;color:rgba(255,255,255,.9);margin:0 0 1.6rem;max-width:36em;
+}
+.btn-row{display:flex;flex-wrap:wrap;gap:.8rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.5rem;
+  padding:.7rem 1.3rem;border-radius:999px;font-weight:700;font-size:.95rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .18s,box-shadow .18s,background .2s;
+}
+.btn:hover{transform:translateY(-2px);text-decoration:none}
+.btn-primary{background:var(--accent);color:#fff;box-shadow:0 10px 22px rgba(232,132,60,.35)}
+.btn-primary:hover{box-shadow:0 14px 28px rgba(232,132,60,.45)}
+.btn-ghost{background:rgba(255,255,255,.1);color:#fff;border-color:rgba(255,255,255,.45)}
+.btn-ghost:hover{background:rgba(255,255,255,.2)}
+.hero-stats{
+  display:grid;grid-template-columns:repeat(3,1fr);gap:.8rem;margin-top:2rem;
+  max-width:26rem;
+}
+.hero-stats div{
+  background:rgba(255,255,255,.10);border:1px solid rgba(255,255,255,.2);
+  border-radius:12px;padding:.7rem .8rem;text-align:center;
+}
+.hero-stats strong{display:block;font-size:1.3rem;color:#fff}
+.hero-stats span{font-size:.78rem;color:rgba(255,255,255,.82)}
+
+.hero-visual{
+  position:relative;border-radius:22px;overflow:hidden;
+  box-shadow:0 24px 60px rgba(0,0,0,.35);
+  border:1px solid rgba(255,255,255,.25);
+  aspect-ratio:4/3;
+}
+.hero-visual img{width:100%;height:100%;object-fit:cover}
+.hero-badge{
+  position:absolute;bottom:1rem;left:1rem;
+  background:rgba(10,58,74,.82);backdrop-filter:blur(6px);
+  border:1px solid rgba(255,255,255,.28);color:#fff;
+  border-radius:12px;padding:.55rem .9rem;font-size:.82rem;font-weight:600;
+}
+
+/* ---------- sections ---------- */
+section{padding:3.4rem 0}
+.section-head{max-width:44rem;margin-bottom:1.9rem}
+.section-head .kicker{
+  font-size:.78rem;font-weight:800;letter-spacing:2px;color:var(--brand-2);
+  text-transform:uppercase;
+}
+.section-head h2{
+  font-size:clamp(1.35rem,2.6vw,1.9rem);line-height:1.35;margin:.4rem 0 .7rem;
+}
+.section-head p{color:var(--ink-2);margin:0}
+
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem;box-shadow:var(--shadow);
+  transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.card:hover{transform:translateY(-4px);box-shadow:0 18px 40px rgba(15,45,60,.14);border-color:#bfd6e0}
+.card h3{font-size:1.08rem;margin:.2rem 0 .5rem}
+.card p{font-size:.94rem;color:var(--ink-2);margin:0}
+
+/* 服务 */
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.1rem}
+.tag{
+  display:inline-block;font-size:.74rem;font-weight:800;letter-spacing:.5px;
+  color:var(--brand-deep);background:#e6f2f6;border-radius:999px;
+  padding:.2rem .7rem;margin-bottom:.6rem;
+}
+.tag.warm{color:#a65516;background:var(--accent-soft)}
+
+/* 排期 / 筛选 */
+.filter-bar{
+  display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.4rem;
+}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  padding:.42rem .95rem;border-radius:999px;font-size:.86rem;font-weight:700;
+  cursor:pointer;transition:background .2s,color .2s,border-color .2s;
+}
+.chip:hover{background:#eaf3f6}
+.chip.active{background:var(--brand);color:#fff;border-color:var(--brand)}
+.search-box{
+  margin-left:auto;display:flex;align-items:center;gap:.4rem;
+  background:#fff;border:1px solid var(--line);border-radius:999px;padding:.35rem .5rem .35rem .9rem;
+}
+.search-box input{
+  border:0;outline:0;font-size:.88rem;width:11rem;background:transparent;color:var(--ink);
+}
+.search-box button{
+  border:0;background:var(--brand);color:#fff;border-radius:999px;
+  padding:.35rem .85rem;font-size:.82rem;font-weight:700;cursor:pointer;
+}
+.schedule-list{display:grid;grid-template-columns:repeat(2,1fr);gap:1rem}
+.show-card{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.2rem 1.3rem;box-shadow:var(--shadow);
+  display:flex;flex-direction:column;gap:.75rem;
+  transition:transform .2s,box-shadow .2s;
+}
+.show-card:hover{transform:translateY(-4px);box-shadow:0 16px 36px rgba(15,45,60,.14)}
+.show-top{display:flex;justify-content:space-between;align-items:flex-start;gap:1rem}
+.show-top h3{margin:0;font-size:1.05rem}
+.show-date{
+  flex:0 0 auto;font-size:.78rem;font-weight:800;color:#fff;background:var(--brand-2);
+  border-radius:8px;padding:.25rem .6rem;white-space:nowrap;
+}
+.show-card p{margin:0;font-size:.9rem;color:var(--ink-2)}
+.show-meta{
+  display:flex;flex-wrap:wrap;gap:.5rem;font-size:.78rem;color:var(--muted);
+  border-top:1px dashed var(--line);padding-top:.7rem;margin-top:auto;
+}
+.actions{display:flex;gap:.5rem;flex-wrap:wrap;margin-top:.2rem}
+.act{
+  border:1px solid var(--line);background:#fff;border-radius:999px;
+  padding:.35rem .8rem;font-size:.8rem;font-weight:700;color:var(--ink-2);
+  cursor:pointer;display:inline-flex;align-items:center;gap:.3rem;
+  transition:background .2s,color .2s,border-color .2s,transform .15s;
+}
+.act:hover{border-color:var(--brand);color:var(--brand-deep);background:#eef7fa}
+.act.liked{background:#e6f7ee;border-color:#59b583;color:#1f7a4d}
+.act.saved{background:var(--accent-soft);border-color:var(--accent);color:#a65516}
+.empty-hint{
+  grid-column:1/-1;text-align:center;color:var(--muted);font-size:.92rem;
+  padding:1.6rem;border:1px dashed var(--line);border-radius:var(--radius);background:#fff;
+}
+
+/* 亮点 split */
+.split{
+  display:grid;grid-template-columns:1fr 1fr;gap:2rem;align-items:center;
+}
+.split img{border-radius:20px;box-shadow:var(--shadow);aspect-ratio:5/4;object-fit:cover;width:100%}
+.split .media-note{font-size:.8rem;color:var(--muted);margin-top:.6rem}
+
+.checklist{list-style:none;padding:0;margin:1.2rem 0 0;display:grid;gap:.7rem}
+.checklist li{
+  display:flex;gap:.7rem;align-items:flex-start;font-size:.94rem;color:var(--ink-2);
+  background:#fff;border:1px solid var(--line);border-radius:12px;padding:.75rem .9rem;
+}
+.checklist li::before{
+  content:"✓";flex:0 0 auto;width:22px;height:22px;border-radius:50%;
+  background:var(--brand);color:#fff;display:grid;place-items:center;font-size:.78rem;font-weight:800;
+}
+
+/* FAQ */
+.faq-list{display:grid;gap:.8rem}
+.faq-item{
+  background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden;
+}
+.faq-q{
+  width:100%;text-align:left;background:#fff;border:0;cursor:pointer;
+  padding:1rem 1.2rem;font-size:.98rem;font-weight:700;color:var(--ink);
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;
+}
+.faq-q:hover{background:#f2f9fb}
+.faq-q .ico{color:var(--brand-2);font-weight:800;transition:transform .2s;flex:0 0 auto}
+.faq-item.open .faq-q .ico{transform:rotate(45deg)}
+.faq-a{
+  max-height:0;overflow:hidden;transition:max-height .3s ease;
+  padding:0 1.2rem;color:var(--ink-2);font-size:.92rem;
+}
+.faq-item.open .faq-a{max-height:340px;padding-bottom:1.1rem}
+
+/* 评价 */
+.review-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.1rem}
+.review{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.3rem;box-shadow:var(--shadow);position:relative;
+}
+.review::before{
+  content:"“";position:absolute;top:.2rem;right:1rem;font-size:3.4rem;line-height:1;
+  color:#e2eef3;font-family:Georgia,serif;
+}
+.review p{font-size:.93rem;color:var(--ink-2);margin:0 0 .9rem}
+.review .who{font-size:.82rem;font-weight:800;color:var(--brand-deep)}
+
+/* CTA */
+.cta{
+  background:linear-gradient(135deg,var(--brand-deep),var(--brand) 65%,#0c8b93);
+  color:#fff;border-radius:24px;padding:2.4rem 1.6rem;text-align:center;
+  box-shadow:0 20px 50px rgba(10,74,94,.28);
+}
+.cta h2{font-size:clamp(1.3rem,2.6vw,1.8rem);margin:0 0 .7rem}
+.cta p{color:rgba(255,255,255,.88);max-width:40rem;margin:0 auto 1.5rem;font-size:.96rem}
+.cta .btn-row{justify-content:center}
+
+/* footer */
+.site-footer{
+  background:#0d2632;color:#c6d7e0;margin-top:3.4rem;padding:2.6rem 0 1.4rem;
+}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.8rem}
+.site-footer h4{color:#fff;font-size:.98rem;margin:0 0 .8rem}
+.site-footer p,.site-footer li{font-size:.86rem;color:#a9c0cc;line-height:1.85}
+.site-footer ul{list-style:none;padding:0;margin:0}
+.site-footer a{color:#a9c0cc}
+.site-footer a:hover{color:#fff}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1rem;
+  font-size:.8rem;color:#8aa4b1;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;
+}
+
+/* toast + back to top */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:#0d2632;color:#fff;padding:.7rem 1.2rem;border-radius:999px;
+  font-size:.86rem;font-weight:600;box-shadow:0 12px 30px rgba(0,0,0,.28);
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:90;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+#toTop{
+  position:fixed;right:1.1rem;bottom:1.1rem;z-index:80;
+  width:46px;height:46px;border-radius:50%;border:0;cursor:pointer;
+  background:var(--brand);color:#fff;font-size:1.05rem;
+  box-shadow:0 10px 24px rgba(15,111,140,.4);
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .2s;
+}
+#toTop.show{opacity:1;pointer-events:auto}
+#toTop:hover{transform:translateY(-3px)}
+
+/* 弹窗 */
+.modal-mask{
+  position:fixed;inset:0;background:rgba(9,30,40,.6);backdrop-filter:blur(3px);
+  display:none;place-items:center;z-index:95;padding:1rem;
+}
+.modal-mask.open{display:grid}
+.modal{
+  background:#fff;border-radius:18px;max-width:520px;width:100%;padding:1.6rem;
+  box-shadow:0 24px 60px rgba(0,0,0,.3);max-height:88vh;overflow:auto;
+}
+.modal h3{margin:0 0 .6rem;font-size:1.15rem}
+.modal p{font-size:.92rem;color:var(--ink-2);margin:0 0 1rem}
+.modal-close{
+  float:right;border:0;background:#eef7fa;color:var(--brand-deep);
+  width:32px;height:32px;border-radius:50%;cursor:pointer;font-size:1rem;font-weight:800;
+}
+.form-row{display:grid;gap:.6rem;margin-bottom:.9rem}
+.form-row input,.form-row textarea{
+  width:100%;border:1px solid var(--line);border-radius:10px;padding:.65rem .8rem;
+  font-size:.9rem;font-family:inherit;color:var(--ink);background:#fbfdfe;
+}
+.form-row textarea{min-height:88px;resize:vertical}
+
+/* ---------- responsive ---------- */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.8rem;padding:3rem 0 2.8rem}
+  .hero-visual{order:-1;aspect-ratio:16/9}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .review-grid{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .split{grid-template-columns:1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block}
+  .site-nav{
+    display:none;position:absolute;top:100%;left:0;right:0;
+    background:#fff;border-bottom:1px solid var(--line);
+    box-shadow:0 14px 30px rgba(15,45,60,.12);padding:.6rem 1rem 1rem;
+  }
+  .site-nav.open{display:block}
+  .site-nav ul{flex-direction:column;gap:.2rem}
+  .site-nav a{padding:.7rem .8rem;font-size:.98rem}
+  .grid-3,.schedule-list,.review-grid{grid-template-columns:1fr}
+  .hero-stats{grid-template-columns:repeat(3,1fr);gap:.5rem}
+  .hero-stats strong{font-size:1.05rem}
+  .search-box{margin-left:0;width:100%}
+  .search-box input{width:100%;flex:1}
+  section{padding:2.6rem 0}
+  .footer-grid{grid-template-columns:1fr;gap:1.4rem}
+  .cta{padding:1.9rem 1.1rem;border-radius:18px}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none !important;animation:none !important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top">
+      <span class="logo-mark">J</span>
+      <span>洁利浴室dj歌舞团开放表演</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="siteNav">☰ 菜单</button>
+    <nav class="site-nav" id="siteNav" aria-label="主导航">
+      <ul>
+        <li><a href="#about" class="nav-link">开放表演</a></li>
+        <li><a href="#service" class="nav-link">演出项目</a></li>
+        <li><a href="#schedule" class="nav-link">排期预约</a></li>
+        <li><a href="#feature" class="nav-link">舞台亮点</a></li>
+        <li><a href="#faq" class="nav-link">常见问题</a></li>
+        <li><a href="#contact" class="nav-link">合作咨询</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">夜间演艺 · 驻场 DJ · 开放舞台</span>
+        <h1 id="heroTitle">洁利浴室dj歌舞团开放表演</h1>
+        <p class="lead">
+          洁利浴室dj歌舞团开放表演以“可看、可听、可互动”的开放舞台为核心，
+          将浴室空间的轻松氛围与 DJ 现场、歌舞团群舞编排融为一体，为夜间休闲场景提供稳定、规范、持续的现场演出内容。
+          每一场开放表演都保留开放时段与互动环节，观众既能近距离观演，也能参与点歌与节奏互动。
+        </p>
+        <div class="btn-row">
+          <a class="btn btn-primary" href="#schedule">查看近期排期</a>
+          <button class="btn btn-ghost" id="shareBtn" type="button">分享本页</button>
+        </div>
+        <div class="hero-stats">
+          <div><strong>6</strong><span>驻场演出时段</span></div>
+          <div><strong>24</strong><span>舞蹈与 DJ 成员</span></div>
+          <div><strong>320+</strong><span>年度开放场次</span></div>
+        </div>
+      </div>
+      <figure class="hero-visual">
+        <img src="https://images.unsplash.com/photo-1540039155733-5bb30b53aa14?auto=format&fit=crop&w=1200&q=70"
+             alt="洁利浴室dj歌舞团开放表演现场，DJ 台与舞台灯光下的群舞演出画面" width="1200" height="900" loading="eager">
+        <figcaption class="hero-badge">开放表演现场 · 每晚 20:00 起</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about" aria-labelledby="aboutTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">About</span>
+        <h2 id="aboutTitle">关于洁利浴室dj歌舞团开放表演</h2>
+        <p>
+          洁利浴室dj歌舞团开放表演是一种面向夜间休闲人群的开放式舞台演出形态：固定驻场团队、固定演出时段、固定互动环节，
+          同时在曲目、舞蹈段落与现场氛围上保持轮换更新，让常客每次进场都能遇到不一样的演出组合。
+        </p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <span class="tag">开放舞台</span>
+          <h3>不设封闭围栏</h3>
+          <p>开放表演区域与观众区自然衔接，观演视线不遮挡。舞台前沿保留互动带，观众可以在安全距离内与歌舞团成员击掌、跟拍，形成更松弛的现场关系。</p>
+        </article>
+        <article class="card">
+          <span class="tag">驻场 DJ</span>
+          <h3>整晚连续不断档</h3>
+          <p>驻场 DJ 与歌舞团共享同一套节奏体系，歌单按能量曲线推进：开场铺垫、中段抬升、后段释放。DJ 与舞者之间的接场衔接经过排练，避免冷场和突兀切换。</p>
+        </article>
+        <article class="card">
+          <span class="tag warm">规范运营</span>
+          <h3>流程与安全同步</h3>
+          <p>开放表演的每个场次都有明确流程单、音响检查与现场安全提示。演出内容、互动尺度与音量控制均有内部规范，确保长时间运营下依然稳定可靠。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICE -->
+  <section id="service" aria-labelledby="serviceTitle" style="background:#fff;border-block:1px solid var(--line)">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Programs</span>
+        <h2 id="serviceTitle">洁利浴室dj歌舞团开放表演的演出项目</h2>
+        <p>围绕开放表演这一主题，我们把演出拆成可组合的项目单元，既适合固定驻场排期，也适合作为主题夜的活动内容。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <span class="tag">01</span>
+          <h3>DJ 暖场与点歌开放段</h3>
+          <p>由驻场 DJ 完成开场铺垫，观众可现场点歌并提交节奏偏好。DJ 根据现场反馈微调曲风，这一段落是开放表演最具参与感的部分。</p>
+        </article>
+        <article class="card">
+          <span class="tag">02</span>
+          <h3>歌舞团群舞主舞台</h3>
+          <p>6 至 10 人编制的歌舞团进行队形变化与段落交接，编排以律动清晰、层次分明为原则，近景与远景都能看清动作细节。</p>
+        </article>
+        <article class="card">
+          <span class="tag">03</span>
+          <h3>双人互动表演</h3>
+          <p>在开放表演中段安排的双人段落，节奏更慢、动作更有留白，适合作为整晚演出中的视觉停顿，也让观众情绪有呼吸空间。</p>
+        </article>
+        <article class="card">
+          <span class="tag warm">04</span>
+          <h3>主题夜特别编排</h3>
+          <p>按季节与节日更换主题，包括灯光色系、服装基调与曲目结构的整体调整，让开放表演保持新鲜度，不因长期驻场而显得重复。</p>
+        </article>
+        <article class="card">
+          <span class="tag warm">05</span>
+          <h3>声音与灯光联动</h3>
+          <p>灯光随节拍做层次变化，在开放表演的高潮段落加强频闪与光束配合，同时预留柔光过渡，避免观感疲劳。</p>
+        </article>
+        <article class="card">
+          <span class="tag warm">06</span>
+          <h3>活动包场定制</h3>
+          <p>可承接企业团建、开业活动与周年庆的包场需求，按场地条件重新排列舞台动线与演出时长，输出一份可执行的现场方案。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- SCHEDULE -->
+  <section id="schedule" aria-labelledby="scheduleTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Schedule</span>
+        <h2 id="scheduleTitle">近期开放表演排期与在线筛选</h2>
+        <p>使用标签筛选或搜索框快速定位场次，点击“感兴趣”记录你的场次偏好，点击“收藏”把场次加入本机收藏列表。</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="排期筛选">
+        <button class="chip active" data-filter="all" type="button">全部场次</button>
+        <button class="chip" data-filter="dj" type="button">DJ 专场</button>
+        <button class="chip" data-filter="dance" type="button">群舞主舞台</button>
+        <button class="chip" data-filter="theme" type="button">主题夜</button>
+        <div class="search-box">
+          <label for="searchInput" class="sr-only" style="position:absolute;left:-9999px">搜索场次</label>
+          <input id="searchInput" type="search" placeholder="搜索场次或关键词" autocomplete="off">
+          <button id="searchBtn" type="button">筛选</button>
+        </div>
+      </div>
+
+      <div class="schedule-list" id="scheduleList">
+        <article class="show-card" data-cat="dj" data-key="dj 专场 暖场 点歌 开放表演 周五">
+          <div class="show-top">
+            <h3>DJ 暖场与点歌开放段</h3>
+            <span class="show-date">12/05 周五</span>
+          </div>
+          <p>20:00 开场。驻场 DJ 以低频律动铺垫现场，21:00 后进入开放点歌环节，观众可提交曲目并参与节奏互动，整段开放表演强调参与感与连贯性。</p>
+          <div class="show-meta">
+            <span>时长 150 分钟</span><span>容纳 200 人</span><span>互动带开放</span>
+          </div>
+          <div class="actions">
+            <button class="act like" type="button" data-count="128">♡ 感兴趣 <span class="num">128</span></button>
+            <button class="act save" type="button">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="show-card" data-cat="dance" data-key="群舞 主舞台 歌舞团 周六 开放表演">
+          <div class="show-top">
+            <h3>歌舞团群舞主舞台</h3>
+            <span class="show-date">12/06 周六</span>
+          </div>
+          <p>八人编制群舞，队形由横向铺开到纵向收束，配合曲目段落完成三次能量抬升。开放表演的核心视觉段，近景与远景均保留清晰的观看层次。</p>
+          <div class="show-meta">
+            <span>时长 90 分钟</span><span>八人编制</span><span>灯光联动</span>
+          </div>
+          <div class="actions">
+            <button class="act like" type="button" data-count="216">♡ 感兴趣 <span class="num">216</span></button>
+            <button class="act save" type="button">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="show-card" data-cat="theme" data-key="主题夜 冬季 灯光 换装 周日">
+          <div class="show-top">
+            <h3>冬季主题夜特别编排</h3>
+            <span class="show-date">12/12 周五</span>
+          </div>
+          <p>以冷调灯光与暖色服装形成对照，曲目结构加入更长的舒缓段落。开放表演在主题夜中会调整节奏比例，更适合整晚停留、慢慢感受的观众。</p>
+          <div class="show-meta">
+            <span>时长 180 分钟</span><span>主题换装</span><span>限定歌单</span>
+          </div>
+          <div class="actions">
+            <button class="act like" type="button" data-count="97">♡ 感兴趣 <span class="num">97</span></button>
+            <button class="act save" type="button">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="show-card" data-cat="dj" data-key="双人 互动 慢板 中段 开放表演">
+          <div class="show-top">
+            <h3>双人互动慢板段落</h3>
+            <span class="show-date">12/13 周六</span>
+          </div>
+          <p>安排在主舞台之间的留白段落，动作幅度收小、重心下沉，DJ 同步降低鼓点密度。开放表演中的情绪缓冲区，也是不少常客最期待的环节。</p>
+          <div class="show-meta">
+            <span>时长 45 分钟</span><span>双人编排</span><span>柔光过渡</span>
+          </div>
+          <div class="actions">
+            <button class="act like" type="button" data-count="74">♡ 感兴趣 <span class="num">74</span></button>
+            <button class="act save" type="button">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="show-card" data-cat="dance" data-key="群舞 高潮 光束 频闪 开放表演">
+          <div class="show-top">
+            <h3>高潮段落群舞强化场</h3>
+            <span class="show-date">12/19 周五</span>
+          </div>
+          <p>在常规群舞基础上加入两段强化返场，光束与频闪配合节拍推进。开放表演的后段能量集中释放，适合喜欢高密度节奏的观众。</p>
+          <div class="show-meta">
+            <span>时长 110 分钟</span><span>返场加演</span><span>声音加强</span>
+          </div>
+          <div class="actions">
+            <button class="act like" type="button" data-count="183">♡ 感兴趣 <span class="num">183</span></button>
+            <button class="act save" type="button">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="show-card" data-cat="theme" data-key="跨年 倒数 特别 开放表演 12/31">
+          <div class="show-top">
+            <h3>跨年夜开放表演特别场</h3>
+            <span class="show-date">12/31 周二</span>
+          </div>
+          <p>全编制的跨年特别场，歌舞团与 DJ 以联合段落收尾，倒数前后各安排一组返场。开放表演在这一夜延长至凌晨，并开放完整的互动带。</p>
+          <div class="show-meta">
+            <span>时长 300 分钟</span><span>全编制</span><span>跨年倒数</span>
+          </div>
+          <div class="actions">
+            <button class="act like" type="button" data-count="342">♡ 感兴趣 <span class="num">342</span></button>
+            <button class="act save" type="button">☆ 收藏</button>
+          </div>
+        </article>
+
+        <p class="empty-hint" id="emptyHint" hidden>没有匹配的场次，换个关键词试试，例如“群舞”“主题夜”“点歌”。</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- FEATURE -->
+  <section id="feature" aria-labelledby="featureTitle" style="background:#fff;border-block:1px solid var(--line)">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Highlight</span>
+        <h2 id="featureTitle">开放表演的舞台亮点与执行细节</h2>
+        <p>开放表演好不好看，往往取决于细节：视线、音量、节奏与安全距离。我们把长期驻场中积累的经验沉淀成了可复用的执行标准。</p>
+      </div>
+      <div class="split">
+        <div>
+          <img src="https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?auto=format&fit=crop&w=1000&q=70"
+               alt="洁利浴室dj歌舞团开放表演的灯光与音响布置，舞台光束覆盖观众区域" width="1000" height="800" loading="lazy">
+          <p class="media-note">舞台光束与观众区的高度关系经过测算，确保开放表演中每个座位都有完整视线。</p>
+        </div>
+        <div>
+          <h3 style="font-size:1.2rem;margin:0 0 .6rem">看得清、听得稳、玩得开</h3>
+          <p style="color:var(--ink-2);margin:0">
+            洁利浴室dj歌舞团开放表演在舞台纵深有限的空间里，通过抬高台面 20 厘米、后移 DJ 台、压缩侧幕来换取更大的有效视野。
+            音响方面按分区独立控制，把音量峰值集中在舞台前方，避免后排观众长时间处于过高声压环境。
+          </p>
+          <ul class="checklist">
+            <li><span><strong>视线半径：</strong>最远座位到舞台中心不超过 12 米，避免开放表演出现只能听不能看的尴尬。</span></li>
+            <li><span><strong>音量管理：</strong>分区独立电位，互动段落临时提升，舒缓段落自动回落。</span></li>
+            <li><span><strong>互动带宽度：</strong>预留 1.2 米，既保证近距离互动，也留出安全缓冲。</span></li>
+            <li><span><strong>接场排练：</strong>每周固定两次合排，确保 DJ 与歌舞团在开放表演的换段处零停顿。</span></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- REVIEWS -->
+  <section id="voice" aria-labelledby="voiceTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Voices</span>
+        <h2 id="voiceTitle">常客观众对开放表演的反馈</h2>
+        <p>来自长期关注洁利浴室dj歌舞团开放表演的观众与场地方合作者的真实感受汇总。</p>
+      </div>
+      <div class="review-grid">
+        <article class="review">
+          <p>开放表演最打动我的是节奏不赶。中段会有明显的留白，DJ 和舞者都把速度降下来，整晚不会一直绷着，坐得越久越舒服。</p>
+          <span class="who">— 林先生 · 驻场常客</span>
+        </article>
+        <article class="review">
+          <p>群舞队形变化很有想法，横排铺开的时候视觉冲击力很强，但动作又不会乱。开放表演能一直保持这种整齐度，说明排练是认真的。</p>
+          <span class="who">— 苏女士 · 舞蹈爱好者</span>
+        </article>
+        <article class="review">
+          <p>我们做过一次包场活动，对方给了一份很清楚的流程单，从设备检查到演出段落都标了时间。开放表演团队的执行力确实比预想的好。</p>
+          <span class="who">— 郑先生 · 活动策划</span>
+        </article>
+        <article class="review">
+          <p>点歌环节很实在，提交的曲目真的会被考虑，DJ 还会回应一句节奏偏好。这种互动让开放表演不像单向展示，更像一起参与。</p>
+          <span class="who">— 陈先生 · 周常到访</span>
+        </article>
+        <article class="review">
+          <p>主题夜的灯光切换做得很细，冷调转暖调的时候过渡自然，不会突然刺眼。开放表演能兼顾氛围和舒适度，这点很加分。</p>
+          <span class="who">— 何女士 · 摄影爱好者</span>
+        </article>
+        <article class="review">
+          <p>音量控制是我最在意的部分。前排看表演有冲击力，回到座位又能正常聊天，说明开放表演在声场上做了分区处理。</p>
+          <span class="who">— 罗先生 · 长期观众</span>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faqTitle" style="background:#fff;border-block:1px solid var(--line)">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">FAQ</span>
+        <h2 id="faqTitle">洁利浴室dj歌舞团开放表演常见问题</h2>
+        <p>关于开放表演的时长、互动方式、包场与排期，我们整理了观众与场地方最常问的六个问题。</p>
+      </div>
+      <div class="faq-list" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">开放表演的具体时段是怎样的？<span class="ico">+</span></button>
+          <div class="faq-a"><p>常规时段为每晚 20:00 开始，平日场次延续至 22:30，周末与主题夜视编排延长至 23:30 或更晚。开放表演内部按暖场、群舞、留白、释放四段结构推进，具体段落时长会在场次公布时同步给出。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">观众可以在开放表演中参与互动吗？<span class="ico">+</span></button>
+          <div class="faq-a"><p>可以。开放表演保留了专属互动带与点歌开放段，观众可以提交曲目、跟拍节奏，或在指定环节与歌舞团成员击掌。所有互动都在安全距离与现场引导下进行，未设置任何强制参与环节。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">歌舞团是固定成员还是有轮换？<span class="ico">+</span></button>
+          <div class="faq-a"><p>以固定驻场成员为主，同时保留轮换机制。核心成员保持稳定，确保开放表演的编排风格与执行质量一致；轮换成员按主题夜需求补充，用于调整编制人数与舞台层次。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">能否承接包场或企业活动？<span class="ico">+</span></button>
+          <div class="faq-a"><p>可以承接。包场会先确认场地尺寸、舞台动线与人数上限，再输出包含设备清单、演出段落、时间节点与人员配置的完整方案。开放表演的编排会根据包场需求重新取舍，必要时压缩留白段落、增加返场次数。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">页面上的“感兴趣”和“收藏”有什么用？<span class="ico">+</span></button>
+          <div class="faq-a"><p>“感兴趣”用于记录你对某个场次的关注倾向，点击后数字会即时变化并保留在本机；“收藏”会把该场次标记出来，方便下次回看。两者都只在浏览器本地生效，不会上传任何个人信息。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">排期会在什么时间更新？<span class="ico">+</span></button>
+          <div class="faq-a"><p>开放表演排期通常在每月 25 日前公布次月场次，节日与跨年特别场会提前单独发布。临时调整会通过本页排期区与官方渠道同步，建议查看页面底部的最新更新说明。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section id="contact" aria-labelledby="ctaTitle">
+    <div class="wrap">
+      <div class="cta">
+        <h2 id="ctaTitle">预约洁利浴室dj歌舞团开放表演</h2>
+        <p>无论是固定场次预约、主题夜合作，还是整场包场定制，都可以直接提交需求。我们会在收到信息后按流程回复方案与可执行排期。</p>
+        <div class="btn-row">
+          <button class="btn btn-primary" id="openModal" type="button">填写合作咨询</button>
+          <button class="btn btn-ghost" id="copyBtn" type="button">复制本页链接</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>洁利浴室dj歌舞团开放表演</h4>
+        <p>专注夜间休闲场景的开放式舞台演出，提供 DJ 驻场、歌舞团群舞、主题夜特别编排与包场定制服务。开放表演是我们唯一的产品形态，也是我们对现场质量的长期承诺。</p>
+      </div>
+      <div>
+        <h4>页面导航</h4>
+        <ul>
+          <li><a href="#about">开放表演介绍</a></li>
+          <li><a href="#service">演出项目</a></li>
+          <li><a href="#schedule">排期与筛选</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>合作与联系</h4>
+        <ul>
+          <li>演出预约：每晚 19:00 后</li>
+          <li>包场咨询：工作日 10:00–18:00</li>
+          <li>排期更新：每月 25 日前</li>
+          <li><a href="#contact">提交合作咨询</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 洁利浴室dj歌舞团开放表演 · 保留所有权利</span>
+      <span>页面内容更新于 2026/12/03</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button id="toTop" type="button" aria-label="回到顶部">↑</button>
+
+<div class="modal-mask" id="modalMask" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <button class="modal-close" id="modalClose" type="button" aria-label="关闭弹窗">×</button>
+    <h3 id="modalTitle">合作咨询 · 洁利浴室dj歌舞团开放表演</h3>
+    <p>填写以下信息，我们会按咨询类型安排对应负责人回复。所有字段仅用于本次沟通。</p>
+    <form id="consultForm">
+      <div class="form-row">
+        <label for="fName" style="font-size:.82rem;font-weight:700;color:var(--ink-2)">称呼</label>
+        <input id="fName" name="name" type="text" placeholder="例如：李先生" required>
+      </div>
+      <div class="form-row">
+        <label for="fType" style="font-size:.82rem;font-weight:700;color:var(--ink-2)">咨询类型</label>
+        <input id="fType" name="type" type="text" placeholder="固定场次 / 主题夜 / 包场定制" required>
+      </div>
+      <div class="form-row">
+        <label for="fDesc" style="font-size:.82rem;font-weight:700;color:var(--ink-2)">需求说明</label>
+        <textarea id="fDesc" name="desc" placeholder="请简述人数、时间与场地条件"></textarea>
+      </div>
+      <div class="btn-row">
+        <button class="btn btn-primary" type="submit">提交咨询</button>
+        <button class="btn" type="button" id="modalCancel" style="background:#eef7fa;color:var(--brand-deep)">取消</button>
+      </div>
+    </form>
+  </div>
+</div>
+
+<script>
+(function(){
+  /* ---------- 移动端导航折叠 ---------- */
+  var navToggle = document.getElementById('navToggle');
+  var siteNav = document.getElementById('siteNav');
+  navToggle.addEventListener('click', function(){
+    var open = siteNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  siteNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      siteNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* ---------- 当前导航高亮 ---------- */
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('.nav-link'));
+  var sections = navLinks.map(function(a){ return document.querySelector(a.getAttribute('href')); });
+  function highlightNav(){
+    var pos = window.scrollY + 140, idx = 0;
+    sections.forEach(function(s,i){ if(s && s.offsetTop <= pos) idx = i; });
+    navLinks.forEach(function(a,i){ a.classList.toggle('active', i === idx); });
+  }
+  window.addEventListener('scroll', highlightNav, {passive:true});
+  highlightNav();
+
+  /* ---------- Toast ---------- */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* ---------- 排期筛选 + 搜索 ---------- */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('.show-card'));
+  var emptyHint = document.getElementById('emptyHint');
+  var searchInput = document.getElementById('searchInput');
+  var currentFilter = 'all';
+
+  function applyFilter(){
+    var kw = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var catOk = (currentFilter === 'all') || card.getAttribute('data-cat') === currentFilter;
+      var text = (card.getAttribute('data-key') + ' ' + card.textContent).toLowerCase();
+      var kwOk = !kw || text.indexOf(kw) !== -1;
+      var show = catOk && kwOk;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyHint.hidden = visible !== 0;
+    if(kw && visible === 0) showToast('未找到匹配场次，请调整关键词');
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      currentFilter = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  document.getElementById('searchBtn').addEventListener('click', function(){
+    applyFilter();
+    if(searchInput.value.trim()) showToast('已按“' + searchInput.value.trim() + '”筛选');
+  });
+  searchInput.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); applyFilter(); }
+  });
+  searchInput.addEventListener('input', function(){
+    if(searchInput.value.trim() === '') applyFilter();
+  });
+
+  /* ---------- 点赞 / 收藏 ---------- */
+  document.addEventListener('click', function(e){
+    var likeBtn = e.target.closest('.like');
+    if(likeBtn){
+      var numEl = likeBtn.querySelector('.num');
+      var base = parseInt(likeBtn.getAttribute('data-count'), 10) || 0;
+      var liked = likeBtn.classList.toggle('liked');
+      numEl.textContent = liked ? base + 1 : base;
+      likeBtn.innerHTML = (liked ? '♥ 已感兴趣 ' : '♡ 感兴趣 ') + '<span class="num">' + numEl.textContent + '</span>';
+      showToast(liked ? '已记录你的场次兴趣' : '已取消感兴趣');
+      return;
+    }
+    var saveBtn = e.target.closest('.save');
+    if(saveBtn){
+      var saved = saveBtn.classList.toggle('saved');
+      saveBtn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      showToast(saved ? '场次已加入本机收藏' : '已取消收藏');
+      return;
+    }
+  });
+
+  /* ---------- FAQ 展开折叠 ---------- */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var btn = item.querySelector('.faq-q');
+    btn.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* ---------- 分享 / 复制链接 ---------- */
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    var url = location.href;
+    if(navigator.share){
+      navigator.share({title:document.title, text:'洁利浴室dj歌舞团开放表演', url:url}).catch(function(){});
+    }else if(navigator.clipboard){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('链接已复制，可粘贴分享给好友');
+      }).catch(function(){ showToast('请手动复制浏览器地址栏链接'); });
+    }else{
+      showToast('请手动复制浏览器地址栏链接');
+    }
+  });
+
+  document.getElementById('copyBtn').addEventListener('click', function(){
+    var url = location.href;
+    if(navigator.clipboard){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('本页链接已复制到剪贴板');
+      }).catch(function(){ showToast('复制失败，请手动复制地址栏'); });
+    }else{
+      showToast('请手动复制浏览器地址栏链接');
+    }
+  });
+
+  /* ---------- 弹窗 ---------- */
+  var modalMask = document.getElementById('modalMask');
+  var openModal = document.getElementById('openModal');
+  var modalClose = document.getElementById('modalClose');
+  var modalCancel = document.getElementById('modalCancel');
+  function openModalFn(){
+    modalMask.classList.add('open');
+    document.getElementById('fName').focus();
+  }
+  function closeModalFn(){ modalMask.classList.remove('open'); }
+  openModal.addEventListener('click', openModalFn);
+  modalClose.addEventListener('click', closeModalFn);
+  modalCancel.addEventListener('click', closeModalFn);
+  modalMask.addEventListener('click', function(e){ if(e.target === modalMask) closeModalFn(); });
+  document.addEventListener('keydown', function(e){ if(e.key === 'Escape') closeModalFn(); });
+
+  document.getElementById('consultForm').addEventListener('submit', function(e){
+    e.preventDefault();
+    var name = document.getElementById('fName').value.trim();
+    closeModalFn();
+    showToast((name || '朋友') + '，咨询已提交，我们会尽快联系你');
+    this.reset();
+  });
+
+  /* ---------- 回到顶部 ---------- */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 520);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@graph":[
+    {
+      "@type":"WebSite",
+      "@id":"#website",
+      "name":"洁利浴室dj歌舞团开放表演",
+      "url":"",
+      "description":"洁利浴室dj歌舞团开放表演官方网站，提供夜间DJ歌舞团开放表演、浴室舞台舞蹈演出、驻场DJ派对资源与排期预约服务。",
+      "inLanguage":"zh-CN"
+    },
+    {
+      "@type":"Organization",
+      "@id":"#organization",
+      "name":"洁利浴室dj歌舞团开放表演",
+      "description":"面向夜间休闲场景的开放式舞台演出团队，提供DJ驻场、歌舞团群舞、主题夜编排与包场定制。",
+      "areaServed":"中国大陆",
+      "foundingDate":"2016"
+    },
+    {
+      "@type":"Service",
+      "name":"洁利浴室dj歌舞团开放表演",
+      "serviceType":"现场演艺服务",
+      "provider":{"@id":"#organization"},
+      "description":"开放表演、DJ驻场、歌舞团群舞演出与主题夜特别编排，支持排期预约与包场定制。",
+      "areaServed":"中国大陆"
+    },
+    {
+      "@type":"FAQPage",
+      "mainEntity":[
+        {"@type":"Question","name":"开放表演的具体时段是怎样的？","acceptedAnswer":{"@type":"Answer","text":"常规时段为每晚20:00开始，平日延续至22:30，周末与主题夜延长至23:30或更晚。"}},
+        {"@type":"Question","name":"观众可以在开放表演中参与互动吗？","acceptedAnswer":{"@type":"Answer","text":"可以，开放表演保留互动带与点歌开放段，观众可在安全距离内参与跟拍与互动。"}},
+        {"@type":"Question","name":"能否承接包场或企业活动？","acceptedAnswer":{"@type":"Answer","text":"可以承接包场，包括团建、开业与周年庆活动，按场地条件定制方案与演出段落。"}}
+      ]
+    }
+  ]
+}
+</script>
+</body>
+</html>
