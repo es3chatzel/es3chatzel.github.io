@@ -1,0 +1,1047 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>91次网_91次网资讯阅读_91次网内容社区</title>
+<meta name="description" content="91次网是面向中文用户的内容资讯与阅读社区，汇集91次网最新看点、91次网栏目解析与社区互动，提供清晰导航与便捷阅读体验。">
+<meta name="keywords" content="91次网,91次网资讯,91次网阅读,91次网社区">
+<link rel="canonical" href="https://www.91ciwang.example/">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "91次网",
+  "url": "https://www.91ciwang.example/",
+  "description": "91次网是面向中文用户的内容资讯与阅读社区",
+  "inLanguage": "zh-CN",
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.91ciwang.example/?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+<style>
+:root{
+  --brand:#1f5f8b;
+  --brand-dark:#15425f;
+  --brand-soft:#e6f0f6;
+  --accent:#e0763a;
+  --accent-soft:#fbeade;
+  --ink:#1c2530;
+  --ink-2:#41505f;
+  --line:#d8e2ea;
+  --bg:#f4f8fb;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 8px 24px rgba(24,61,88,.10);
+  --shadow-hover:0 14px 34px rgba(24,61,88,.18);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+button{font-family:inherit;cursor:pointer}
+.wrap{width:min(1180px,92vw);margin:0 auto}
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+
+/* 头部 */
+.header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{
+  display:flex;align-items:center;gap:1rem;
+  justify-content:space-between;
+  padding:.72rem 0;
+}
+.logo{
+  display:flex;align-items:center;gap:.55rem;
+  font-weight:800;font-size:1.32rem;letter-spacing:.02em;
+  color:var(--brand-dark);
+}
+.logo-mark{
+  width:36px;height:36px;border-radius:10px;
+  background:linear-gradient(135deg,var(--brand),#3d86b8);
+  color:#fff;display:grid;place-items:center;
+  font-size:1rem;font-weight:800;
+  box-shadow:0 4px 12px rgba(31,95,139,.35);
+}
+.logo small{font-weight:500;font-size:.68rem;color:var(--ink-2);letter-spacing:.16em}
+.main-nav ul{
+  display:flex;gap:.35rem;list-style:none;margin:0;padding:0;
+}
+.main-nav a{
+  display:block;padding:.45rem .8rem;border-radius:10px;
+  font-size:.94rem;color:var(--ink-2);font-weight:600;
+  transition:background .2s,color .2s;
+}
+.main-nav a:hover,.main-nav a:focus-visible{background:var(--brand-soft);color:var(--brand-dark)}
+.main-nav a:focus-visible{outline:2px solid var(--brand);outline-offset:2px}
+.nav-toggle{
+  display:none;background:var(--brand-soft);border:1px solid var(--line);
+  border-radius:10px;padding:.45rem .7rem;font-size:1.1rem;color:var(--brand-dark);
+}
+.header-tools{display:flex;align-items:center;gap:.6rem}
+.search-box{display:flex;align-items:center;background:var(--brand-soft);border-radius:10px;padding:.2rem .5rem;border:1px solid transparent;transition:border .2s}
+.search-box:focus-within{border-color:var(--brand)}
+.search-box input{
+  border:0;background:transparent;outline:0;padding:.35rem .4rem;
+  font-size:.9rem;width:150px;color:var(--ink);
+}
+.search-box button{
+  border:0;background:transparent;color:var(--brand-dark);font-size:1rem;padding:.2rem .35rem;border-radius:8px;
+}
+.search-box button:hover{background:#d3e5f0}
+
+/* 主视觉 */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(135deg,#12405e 0%,#1f5f8b 46%,#3f8bb9 100%);
+  color:#fff;
+  padding:4.2rem 0 3.4rem;
+}
+.hero::after{
+  content:"";position:absolute;inset:auto -10% -40% auto;
+  width:60vw;height:60vw;max-width:620px;max-height:620px;
+  background:radial-gradient(circle,rgba(255,255,255,.22),transparent 62%);
+  border-radius:50%;
+}
+.hero-grid{position:relative;z-index:2;display:grid;grid-template-columns:1.15fr .85fr;gap:2.6rem;align-items:center}
+.eyebrow{
+  display:inline-block;font-size:.78rem;letter-spacing:.22em;
+  background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.35);
+  padding:.28rem .8rem;border-radius:999px;margin-bottom:1rem;
+}
+.hero h1{font-size:clamp(1.9rem,4.2vw,3rem);line-height:1.28;margin:0 0 1rem;font-weight:800}
+.hero h1 em{font-style:normal;color:#ffd9bd}
+.hero p.lead{font-size:1.03rem;color:#e6f1f8;margin:0 0 1.6rem;max-width:38em}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.4rem;
+  padding:.72rem 1.35rem;border-radius:11px;font-weight:700;font-size:.95rem;
+  border:1px solid transparent;transition:transform .18s,box-shadow .18s,background .18s;
+}
+.btn-primary{background:var(--accent);color:#fff;box-shadow:0 8px 20px rgba(224,118,58,.35)}
+.btn-primary:hover,.btn-primary:focus-visible{transform:translateY(-2px);box-shadow:0 12px 26px rgba(224,118,58,.45)}
+.btn-ghost{background:rgba(255,255,255,.12);color:#fff;border-color:rgba(255,255,255,.45)}
+.btn-ghost:hover,.btn-ghost:focus-visible{background:rgba(255,255,255,.22);transform:translateY(-2px)}
+.btn:focus-visible{outline:2px solid #fff;outline-offset:3px}
+.hero-stats{
+  display:grid;grid-template-columns:repeat(3,1fr);gap:.8rem;margin-top:2rem;
+}
+.stat{
+  background:rgba(255,255,255,.10);border:1px solid rgba(255,255,255,.24);
+  border-radius:12px;padding:.85rem .7rem;text-align:center;
+}
+.stat b{display:block;font-size:1.38rem;color:#ffd9bd;line-height:1.3}
+.stat span{font-size:.78rem;color:#d8e9f4}
+.hero-card{
+  background:rgba(255,255,255,.12);
+  border:1px solid rgba(255,255,255,.3);
+  border-radius:18px;padding:1.2rem;
+  backdrop-filter:blur(6px);
+  box-shadow:0 18px 40px rgba(8,32,50,.28);
+}
+.hero-card img{border-radius:12px;aspect-ratio:16/10;object-fit:cover}
+.hero-card h2{font-size:1.02rem;margin:.9rem 0 .35rem}
+.hero-card p{font-size:.86rem;color:#dbeaf4;margin:0}
+
+/* 区块通用 */
+section{padding:3.6rem 0}
+.section-head{max-width:52em;margin-bottom:2rem}
+.section-head .kicker{
+  color:var(--accent);font-weight:800;font-size:.8rem;letter-spacing:.18em;
+  display:block;margin-bottom:.5rem;
+}
+.section-head h2{font-size:clamp(1.4rem,2.7vw,2rem);margin:0 0 .7rem;line-height:1.35;color:var(--brand-dark)}
+.section-head p{margin:0;color:var(--ink-2);font-size:.97rem}
+.alt{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+
+/* 卡片网格 */
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.3rem}
+.grid-4{display:grid;grid-template-columns:repeat(4,1fr);gap:1.2rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.card:hover,.card:focus-within{transform:translateY(-5px);box-shadow:var(--shadow-hover);border-color:#b9d3e3}
+.card-img{position:relative;overflow:hidden}
+.card-img img{aspect-ratio:16/10;object-fit:cover;transition:transform .5s}
+.card:hover .card-img img{transform:scale(1.05)}
+.tag{
+  position:absolute;left:.7rem;top:.7rem;
+  background:rgba(21,66,95,.88);color:#fff;font-size:.72rem;
+  padding:.16rem .6rem;border-radius:999px;letter-spacing:.04em;
+}
+.card-body{padding:1.05rem 1.1rem 1.15rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.card-body h3{font-size:1.05rem;margin:0;line-height:1.45;color:var(--ink)}
+.card-body p{margin:0;font-size:.88rem;color:var(--ink-2);flex:1}
+.card-meta{display:flex;align-items:center;justify-content:space-between;gap:.5rem;font-size:.78rem;color:#6a7c8c;border-top:1px dashed var(--line);padding-top:.6rem;margin-top:.2rem}
+.like-btn,.fav-btn{
+  background:transparent;border:1px solid var(--line);border-radius:999px;
+  padding:.2rem .62rem;font-size:.78rem;color:var(--ink-2);
+  display:inline-flex;align-items:center;gap:.28rem;transition:all .2s;
+}
+.like-btn:hover,.fav-btn:hover{border-color:var(--accent);color:var(--accent)}
+.like-btn[aria-pressed="true"]{background:var(--accent-soft);border-color:var(--accent);color:#b4531f}
+.fav-btn[aria-pressed="true"]{background:var(--brand-soft);border-color:var(--brand);color:var(--brand-dark)}
+
+/* 筛选标签 */
+.filters{display:flex;flex-wrap:wrap;gap:.55rem;margin-bottom:1.5rem}
+.chip{
+  background:#fff;border:1px solid var(--line);border-radius:999px;
+  padding:.4rem 1rem;font-size:.86rem;color:var(--ink-2);font-weight:600;
+  transition:all .18s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-dark)}
+.chip.is-active{background:var(--brand);border-color:var(--brand);color:#fff;box-shadow:0 6px 14px rgba(31,95,139,.28)}
+.chip:focus-visible{outline:2px solid var(--brand);outline-offset:2px}
+.filter-empty{
+  display:none;padding:1.6rem;text-align:center;color:var(--ink-2);
+  background:#fff;border:1px dashed var(--line);border-radius:var(--radius);
+}
+.filter-empty.show{display:block}
+
+/* 深度解读 */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:2.4rem;align-items:center}
+.split img{border-radius:18px;box-shadow:var(--shadow);aspect-ratio:4/3;object-fit:cover}
+.split h2{font-size:clamp(1.4rem,2.6vw,1.95rem);margin:0 0 1rem;color:var(--brand-dark);line-height:1.36}
+.split p{color:var(--ink-2);margin:0 0 .9rem;font-size:.97rem}
+.feature-list{list-style:none;margin:1.3rem 0 0;padding:0;display:grid;gap:.7rem}
+.feature-list li{display:flex;gap:.7rem;align-items:flex-start;font-size:.93rem;color:var(--ink-2)}
+.feature-list li::before{
+  content:"✓";flex:0 0 auto;
+  width:22px;height:22px;border-radius:50%;
+  background:var(--brand-soft);color:var(--brand-dark);
+  display:grid;place-items:center;font-size:.74rem;font-weight:800;margin-top:.18rem;
+}
+
+/* 数据条 */
+.metrics{display:grid;grid-template-columns:repeat(4,1fr);gap:1.1rem}
+.metric{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.3rem 1.1rem;text-align:center;transition:transform .2s,box-shadow .2s;
+}
+.metric:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+.metric b{display:block;font-size:clamp(1.5rem,3vw,2.05rem);color:var(--brand);line-height:1.2}
+.metric span{font-size:.85rem;color:var(--ink-2)}
+
+/* 文章列表 */
+.article-list{display:grid;gap:1.1rem}
+.article{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.15rem 1.25rem;display:grid;grid-template-columns:1fr auto;gap:1rem;align-items:center;
+  transition:border-color .2s,box-shadow .2s,transform .2s;
+}
+.article:hover{border-color:#b9d3e3;box-shadow:var(--shadow);transform:translateY(-3px)}
+.article h3{margin:0 0 .35rem;font-size:1.06rem;line-height:1.45}
+.article p{margin:0;font-size:.88rem;color:var(--ink-2)}
+.article .date{font-size:.8rem;color:#6a7c8c;white-space:nowrap}
+.article-tags{display:flex;gap:.4rem;flex-wrap:wrap;margin-top:.45rem}
+.article-tags span{font-size:.72rem;background:var(--brand-soft);color:var(--brand-dark);border-radius:6px;padding:.1rem .5rem}
+
+/* FAQ */
+.faq{display:grid;gap:.8rem;max-width:58em}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:transparent;border:0;
+  padding:1rem 1.15rem;font-size:.98rem;font-weight:700;color:var(--ink);
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;
+  transition:background .2s;
+}
+.faq-q:hover{background:var(--brand-soft)}
+.faq-q:focus-visible{outline:2px solid var(--brand);outline-offset:-2px}
+.faq-q .ico{flex:0 0 auto;width:24px;height:24px;border-radius:50%;background:var(--brand-soft);color:var(--brand-dark);display:grid;place-items:center;font-size:.9rem;transition:transform .25s}
+.faq-item.open .faq-q .ico{transform:rotate(45deg)}
+.faq-a{padding:0 1.15rem;max-height:0;overflow:hidden;transition:max-height .3s ease,padding .3s ease;color:var(--ink-2);font-size:.92rem}
+.faq-item.open .faq-a{max-height:340px;padding:0 1.15rem 1.1rem}
+
+/* 订阅/CTA */
+.cta{
+  background:linear-gradient(135deg,#15425f,#2c7aa8);
+  color:#fff;border-radius:20px;padding:2.6rem 2rem;text-align:center;
+  box-shadow:0 20px 46px rgba(21,66,95,.28);
+}
+.cta h2{margin:0 0 .6rem;font-size:clamp(1.35rem,2.6vw,1.9rem)}
+.cta p{margin:0 auto 1.5rem;max-width:44em;color:#dcecf6;font-size:.96rem}
+.cta-form{display:flex;gap:.6rem;justify-content:center;flex-wrap:wrap}
+.cta-form input{
+  border:1px solid rgba(255,255,255,.45);background:rgba(255,255,255,.14);
+  color:#fff;border-radius:10px;padding:.7rem 1rem;font-size:.92rem;min-width:min(260px,80vw);
+  outline:0;
+}
+.cta-form input::placeholder{color:#cfe4f0}
+.cta-form input:focus{border-color:#ffd9bd;box-shadow:0 0 0 3px rgba(255,217,189,.3)}
+.form-msg{margin-top:.9rem;font-size:.86rem;min-height:1.2em;color:#ffd9bd}
+
+/* 页脚 */
+.footer{background:#0f2c40;color:#c9dbe7;padding:3rem 0 1.6rem;margin-top:3.6rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:2rem}
+.footer h4{color:#fff;font-size:.95rem;margin:0 0 .9rem;letter-spacing:.04em}
+.footer p{font-size:.86rem;color:#a9c2d3;margin:0 0 .9rem}
+.footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.5rem}
+.footer a{font-size:.86rem;color:#b7cedc;transition:color .2s}
+.footer a:hover,.footer a:focus-visible{color:#ffd9bd}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.14);margin-top:2.2rem;padding-top:1.2rem;
+  display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;
+  font-size:.8rem;color:#8eabbe;
+}
+.copy-line{display:flex;align-items:center;gap:.6rem;flex-wrap:wrap}
+.mini-btn{
+  background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.25);
+  color:#d7e7f1;border-radius:8px;padding:.28rem .7rem;font-size:.76rem;
+  transition:background .2s;
+}
+.mini-btn:hover{background:rgba(255,255,255,.2)}
+
+/* 回到顶部 */
+.to-top{
+  position:fixed;right:18px;bottom:22px;z-index:60;
+  width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;border:0;font-size:1.1rem;
+  box-shadow:0 10px 24px rgba(31,95,139,.4);
+  opacity:0;visibility:hidden;transform:translateY(12px);
+  transition:opacity .25s,transform .25s,visibility .25s,background .2s;
+}
+.to-top.show{opacity:1;visibility:visible;transform:translateY(0)}
+.to-top:hover{background:var(--brand-dark)}
+
+/* Toast */
+.toast{
+  position:fixed;left:50%;bottom:96px;transform:translate(-50%,18px);
+  background:rgba(16,38,54,.94);color:#fff;padding:.72rem 1.2rem;border-radius:11px;
+  font-size:.88rem;z-index:80;opacity:0;visibility:hidden;transition:all .28s;
+  box-shadow:0 12px 30px rgba(0,0,0,.28);max-width:86vw;text-align:center;
+}
+.toast.show{opacity:1;visibility:visible;transform:translate(-50%,0)}
+
+/* 响应式 */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:2rem}
+  .hero{padding:3.4rem 0 2.8rem}
+  .grid-4{grid-template-columns:repeat(2,1fr)}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .split{grid-template-columns:1fr;gap:1.8rem}
+  .metrics{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .search-box input{width:120px}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block}
+  .main-nav{
+    position:absolute;left:0;right:0;top:100%;
+    background:#fff;border-bottom:1px solid var(--line);
+    box-shadow:0 14px 30px rgba(21,66,95,.14);
+    padding:.6rem .9rem 1rem;
+    display:none;
+  }
+  .main-nav.open{display:block}
+  .main-nav ul{flex-direction:column;gap:.2rem}
+  .main-nav a{padding:.7rem .8rem;font-size:.96rem}
+  .header-inner{position:relative}
+  .search-box{display:none}
+  .grid-3,.grid-4{grid-template-columns:1fr}
+  .hero-stats{grid-template-columns:repeat(3,1fr);gap:.5rem}
+  .stat b{font-size:1.1rem}
+  .stat span{font-size:.7rem}
+  .article{grid-template-columns:1fr}
+  .article .date{order:-1}
+  section{padding:2.8rem 0}
+  .cta{padding:2rem 1.2rem;border-radius:16px}
+  .footer-grid{grid-template-columns:1fr;gap:1.6rem}
+}
+@media (max-width:420px){
+  body{font-size:15px}
+  .hero-stats{grid-template-columns:1fr}
+  .metrics{grid-template-columns:1fr}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="91次网 首页">
+      <span class="logo-mark" aria-hidden="true">91</span>
+      <span>91次网<br><small>CONTENT HUB</small></span>
+    </a>
+
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#top">首页</a></li>
+        <li><a href="#topics">频道看点</a></li>
+        <li><a href="#insight">深度解读</a></li>
+        <li><a href="#articles">资讯速递</a></li>
+        <li><a href="#community">社区互动</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+
+    <div class="header-tools">
+      <div class="search-box" role="search">
+        <label class="sr-only" for="siteSearch">搜索91次网内容</label>
+        <input id="siteSearch" type="search" placeholder="搜索看点…" autocomplete="off">
+        <button type="button" id="searchBtn" aria-label="搜索">🔍</button>
+      </div>
+      <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav" aria-label="展开导航">☰</button>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- 主视觉 -->
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">91次网 · 中文内容资讯平台</span>
+        <h1>在91次网，读懂<em>值得反复阅读</em>的每一次更新</h1>
+        <p class="lead">91次网以清晰栏目、可靠信息与轻量阅读体验为核心，围绕都市生活、行业观察、文化读物与实用工具，为中文读者整理每日值得关注的内容。每一次打开，都能找到与自己节奏相符的阅读入口。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#topics">浏览频道看点</a>
+          <a class="btn btn-ghost" href="#insight">查看深度解读</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat"><b>12</b><span>内容频道</span></div>
+          <div class="stat"><b>480+</b><span>每周精选</span></div>
+          <div class="stat"><b>36万</b><span>月度读者</span></div>
+        </div>
+      </div>
+
+      <aside class="hero-card">
+        <img src="https://picsum.photos/seed/ciwang-hero/960/600" alt="91次网首页主推专题的图文封面，展示城市阅读空间与内容策划场景" loading="lazy">
+        <h2>本周热榜 · 91次网编辑精选</h2>
+        <p>从生活节奏到行业窗口，编辑团队按主题整理可读、可查、可收藏的内容卡片，帮助读者在有限时间内建立完整认知。</p>
+      </aside>
+    </div>
+  </section>
+
+  <!-- 频道看点 -->
+  <section id="topics">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">CHANNELS</span>
+        <h2>91次网频道看点：按兴趣快速定位内容</h2>
+        <p>91次网把庞杂信息拆分为可切换的主题频道。点击标签即可筛选，卡片会实时给出匹配结果；每一张卡片都配有详细说明、阅读标签与互动入口，方便你判断是否值得深入。</p>
+      </div>
+
+      <div class="filters" id="filterBar" role="group" aria-label="内容频道筛选">
+        <button class="chip is-active" data-filter="all">全部</button>
+        <button class="chip" data-filter="life">生活方式</button>
+        <button class="chip" data-filter="city">城市观察</button>
+        <button class="chip" data-filter="tech">数字工具</button>
+        <button class="chip" data-filter="culture">文化阅读</button>
+      </div>
+
+      <div class="grid-3" id="cardGrid">
+        <article class="card" data-cat="life">
+          <div class="card-img">
+            <img src="https://picsum.photos/seed/ciwang-life1/720/450" alt="91次网生活方式频道的周末市集与慢节奏生活场景配图" loading="lazy">
+            <span class="tag">生活方式</span>
+          </div>
+          <div class="card-body">
+            <h3>一周里最值得留白的三个时段</h3>
+            <p>从通勤到夜间收尾，介绍如何把碎片时间整理成可复用的小习惯，让生活节奏更稳定，也是91次网读者收藏率最高的内容之一。</p>
+            <div class="card-meta">
+              <button class="like-btn" type="button" aria-pressed="false">♥ <span>128</span></button>
+              <button class="fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="city">
+          <div class="card-img">
+            <img src="https://picsum.photos/seed/ciwang-city1/720/450" alt="91次网城市观察频道拍摄的街区更新与商业空间界面" loading="lazy">
+            <span class="tag">城市观察</span>
+          </div>
+          <div class="card-body">
+            <h3>街区更新中，小店如何保持自己</h3>
+            <p>走近街角书店、社区咖啡和独立工作室，观察小尺度商业在城市更新中的位置，并整理出一份可参考的选址与经营清单。</p>
+            <div class="card-meta">
+              <button class="like-btn" type="button" aria-pressed="false">♥ <span>96</span></button>
+              <button class="fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="tech">
+          <div class="card-img">
+            <img src="https://picsum.photos/seed/ciwang-tech1/720/450" alt="91次网数字工具频道展示的桌面笔记与信息整理工具界面" loading="lazy">
+            <span class="tag">数字工具</span>
+          </div>
+          <div class="card-body">
+            <h3>把信息流变成自己的知识台</h3>
+            <p>梳理收藏、标注、归档三个动作的先后顺序，用一套轻量流程替代无休止的转发式收藏，让数字工具真正服务阅读。</p>
+            <div class="card-meta">
+              <button class="like-btn" type="button" aria-pressed="false">♥ <span>154</span></button>
+              <button class="fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="culture">
+          <div class="card-img">
+            <img src="https://picsum.photos/seed/ciwang-culture1/720/450" alt="91次网文化阅读频道的书架特写，摆放着当季推荐读物" loading="lazy">
+            <span class="tag">文化阅读</span>
+          </div>
+          <div class="card-body">
+            <h3>当季书单：六本适合慢读的作品</h3>
+            <p>不做长篇书评，只讲每本书适合在什么状态下读、能解决什么问题，以及读完之后最值得停下来的那一页。</p>
+            <div class="card-meta">
+              <button class="like-btn" type="button" aria-pressed="false">♥ <span>87</span></button>
+              <button class="fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="life">
+          <div class="card-img">
+            <img src="https://picsum.photos/seed/ciwang-life2/720/450" alt="91次网生活方式内容中展示的家居整理与收纳细节" loading="lazy">
+            <span class="tag">生活方式</span>
+          </div>
+          <div class="card-body">
+            <h3>小空间收纳的三条减法原则</h3>
+            <p>先减品类、再减数量、最后减动作，把收纳逻辑落到日常使用路径上，让整理成果能够维持而不是反复返工。</p>
+            <div class="card-meta">
+              <button class="like-btn" type="button" aria-pressed="false">♥ <span>73</span></button>
+              <button class="fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="tech">
+          <div class="card-img">
+            <img src="https://picsum.photos/seed/ciwang-tech2/720/450" alt="91次网数字工具频道展示的移动端阅读与订阅管理界面" loading="lazy">
+            <span class="tag">数字工具</span>
+          </div>
+          <div class="card-body">
+            <h3>订阅太多怎么办：一份精简清单</h3>
+            <p>按照打开频率、信息密度与替代成本三项指标，重新编排订阅列表，把有限注意力留给真正持续更新的来源。</p>
+            <div class="card-meta">
+              <button class="like-btn" type="button" aria-pressed="false">♥ <span>110</span></button>
+              <button class="fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="city">
+          <div class="card-img">
+            <img src="https://picsum.photos/seed/ciwang-city2/720/450" alt="91次网城市观察频道记录的城市慢行系统与公共空间" loading="lazy">
+            <span class="tag">城市观察</span>
+          </div>
+          <div class="card-body">
+            <h3>慢行系统里的城市温度</h3>
+            <p>从树荫、照明到座椅密度，拆解步行体验中的具体变量，说明为什么细节决定了公共空间是否真正被使用。</p>
+            <div class="card-meta">
+              <button class="like-btn" type="button" aria-pressed="false">♥ <span>64</span></button>
+              <button class="fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="culture">
+          <div class="card-img">
+            <img src="https://picsum.photos/seed/ciwang-culture2/720/450" alt="91次网文化阅读频道展示的展览海报与文献陈列" loading="lazy">
+            <span class="tag">文化阅读</span>
+          </div>
+          <div class="card-body">
+            <h3>看展之前，先做这三件事</h3>
+            <p>了解背景、确认动线、准备一个自己的问题，让观展从打卡变成有结果的经历，也能提升回看资料时的收获。</p>
+            <div class="card-meta">
+              <button class="like-btn" type="button" aria-pressed="false">♥ <span>91</span></button>
+              <button class="fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="life">
+          <div class="card-img">
+            <img src="https://picsum.photos/seed/ciwang-life3/720/450" alt="91次网生活方式频道展示的清晨厨房与餐食准备场景" loading="lazy">
+            <span class="tag">生活方式</span>
+          </div>
+          <div class="card-body">
+            <h3>工作日的十五分钟早餐方案</h3>
+            <p>以食材复用为思路，给出三套可轮换的组合，兼顾饱腹感、准备时间与清洗成本，适合节奏紧凑的工作日。</p>
+            <div class="card-meta">
+              <button class="like-btn" type="button" aria-pressed="false">♥ <span>142</span></button>
+              <button class="fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <div class="filter-empty" id="filterEmpty">当前筛选下暂无匹配内容，请切换其他频道或清空筛选条件。</div>
+    </div>
+  </section>
+
+  <!-- 深度解读 -->
+  <section class="alt" id="insight">
+    <div class="wrap split">
+      <img src="https://picsum.photos/seed/ciwang-insight/900/680" alt="91次网深度解读栏目配图，呈现编辑台与内容策划工作场景" loading="lazy">
+      <div>
+        <span class="kicker">INSIGHT</span>
+        <h2>91次网的深度解读，为什么值得慢慢读</h2>
+        <p>信息很多，但真正能带来判断依据的内容并不多。91次网的深度解读遵循同一条原则：先给结论，再给路径，最后给可以马上执行的动作。这样读者即使只读三分之二，也能带走明确的判断。</p>
+        <p>在具体写作中，编辑团队会保留原始数据与出处说明，并把复杂问题拆成若干可验证的小结论。读者可以在评论区补充经验，也可以在文章末尾标记收藏，方便下次按主题回看。</p>
+        <ul class="feature-list">
+          <li>结论前置：每篇解读都在开头交代核心判断，节省检索时间。</li>
+          <li>路径清晰：重要观点配备来源说明与验证入口，便于横向比较。</li>
+          <li>动作可执行：末尾给出三步以内的具体建议，避免空泛表述。</li>
+          <li>持续更新：主题基于读者反馈定期修订，形成可复用的内容资产。</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- 数据指标 -->
+  <section>
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">BY THE NUMBERS</span>
+        <h2>用几组数据，说明91次网的内容结构</h2>
+        <p>内容平台的价值在于稳定与可预期。以下指标反映91次网近期在栏目建设、内容更新与读者互动上的整体节奏。</p>
+      </div>
+      <div class="metrics">
+        <div class="metric"><b>12</b><span>常驻内容频道</span></div>
+        <div class="metric"><b>480+</b><span>每周精选稿件</span></div>
+        <div class="metric"><b>36万</b><span>月度活跃读者</span></div>
+        <div class="metric"><b>96%</b><span>内容可检索覆盖率</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 资讯速递 -->
+  <section class="alt" id="articles">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">NEWSFEED</span>
+        <h2>91次网资讯速递：近期值得关注的内容动向</h2>
+        <p>资讯速递按时间整理91次网近期的重要更新，涵盖栏目调整、专题上线与互动功能改进，帮助读者了解平台的内容走向。</p>
+      </div>
+
+      <div class="article-list">
+        <article class="article">
+          <div>
+            <h3>91次网推出“十二次阅读”年度专题</h3>
+            <p>该专题以十二个月为轴，每月精选一类可重复阅读的内容主题，并在页面内提供完整目录与往期回看入口。</p>
+            <div class="article-tags"><span>专题上线</span><span>年度策划</span></div>
+          </div>
+          <span class="date">2026-12-01</span>
+        </article>
+
+        <article class="article">
+          <div>
+            <h3>频道筛选功能升级，支持标签组合与即时反馈</h3>
+            <p>读者在浏览91次网频道看点时，可通过标签快速缩小范围，切换过程中会即时提示结果数量，减少无效翻页。</p>
+            <div class="article-tags"><span>功能更新</span><span>阅读体验</span></div>
+          </div>
+          <span class="date">2026-11-24</span>
+        </article>
+
+        <article class="article">
+          <div>
+            <h3>社区互动板块新增收藏与评论折叠机制</h3>
+            <p>为提升长页面的浏览效率，社区互动区域的评论将默认折叠展示，读者可按需展开，同时收藏状态会在页面内即时保留。</p>
+            <div class="article-tags"><span>社区互动</span><span>体验优化</span></div>
+          </div>
+          <span class="date">2026-11-12</span>
+        </article>
+
+        <article class="article">
+          <div>
+            <h3>91次网内容规范更新，强调来源说明与结论前置</h3>
+            <p>新版规范要求解读类内容在开头明确结论，并在正文中标注主要依据，方便读者核验与二次传播。</p>
+            <div class="article-tags"><span>内容规范</span><span>编辑标准</span></div>
+          </div>
+          <span class="date">2026-10-30</span>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 社区互动 -->
+  <section id="community">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">COMMUNITY</span>
+        <h2>社区互动：把阅读延伸成讨论</h2>
+        <p>91次网相信，好的内容需要被讨论才能真正成型。在社区互动区域，读者可以留下自己的经验判断，也可以查看他人的补充视角。为使页面保持轻盈，评论默认折叠，点击即可展开全部内容。</p>
+      </div>
+
+      <div class="grid-3" style="align-items:start">
+        <div class="card" style="padding:1.2rem">
+          <h3 style="margin:0 0 .5rem;font-size:1.02rem">读者留言区</h3>
+          <p style="margin:0 0 1rem;font-size:.9rem;color:var(--ink-2)">这里汇总了来自读者的精选反馈，围绕内容选题、阅读节奏与功能使用展开。</p>
+          <button class="chip is-active" type="button" id="toggleComments" aria-expanded="false">展开全部评论（3）</button>
+          <div id="comments" style="max-height:0;overflow:hidden;transition:max-height .35s ease">
+            <div style="border-top:1px dashed var(--line);margin-top:1rem;padding-top:.9rem">
+              <p style="margin:0 0 .5rem;font-size:.9rem"><strong>晨读者·林</strong>：深度解读的结论前置很实用，通勤路上两分钟就能判断是否需要细读。</p>
+              <p style="margin:0 0 .5rem;font-size:.9rem"><strong>城市漫游者</strong>：频道筛选的响应速度不错，切到文化阅读后内容明显少了无关项。</p>
+              <p style="margin:0;font-size:.9rem"><strong>整理控阿哲</strong>：收藏按钮的状态保留很贴心，页面刷新后仍能看到自己标记过的内容。</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="card" style="padding:1.2rem">
+          <h3 style="margin:0 0 .5rem;font-size:1.02rem">编辑说明</h3>
+          <p style="margin:0 0 .8rem;font-size:.9rem;color:var(--ink-2)">91次网的编辑流程包含选题评估、来源核验、结构重排与读者试读四个环节，确保内容在密度与可读性之间保持平衡。</p>
+          <p style="margin:0 0 .8rem;font-size:.9rem;color:var(--ink-2)">如发现内容表述不清或信息需要更新，可通过页脚的入口提交反馈，编辑会在三个工作日内处理并标注修订记录。</p>
+          <button class="chip" type="button" id="copyLinkBtn">复制本页链接</button>
+        </div>
+
+        <div class="card" style="padding:1.2rem">
+          <h3 style="margin:0 0 .5rem;font-size:1.02rem">投稿入口</h3>
+          <p style="margin:0 0 .9rem;font-size:.9rem;color:var(--ink-2)">欢迎把自己的观察、经验与整理成果写成可读的短文。投稿时请说明主题、篇幅与可提供的依据。</p>
+          <button class="chip" type="button" id="submitBtn">打开投稿说明</button>
+          <button class="chip" type="button" id="likeBigBtn" aria-pressed="false" style="margin-left:.4rem">♥ 为本站点赞 <span id="likeBigNum">318</span></button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="alt" id="faq">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">FAQ</span>
+        <h2>关于91次网的常见问题</h2>
+        <p>以下问题整理自读者最常提及的疑问，点击问题即可展开查看说明。</p>
+      </div>
+
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">91次网的内容主要覆盖哪些方向？<span class="ico" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>91次网目前以生活方式、城市观察、数字工具与文化阅读四大方向为主，每个方向下再细分若干常驻频道。内容兼顾短读与长读，读者可以按主题标签快速切换，也可以按阅读时长选择入口。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">页面上的筛选和收藏如何生效？<span class="ico" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>频道标签筛选在本页前端即时执行，无需跳转即可看到结果变化。点赞与收藏属于浏览器本地状态，同一设备内持续保留；评论折叠与展开同样在本地完成，不产生额外加载。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">如何反馈内容问题或提交建议？<span class="ico" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>可通过页面底部的反馈入口说明问题所在的位置与具体情况。团队会对内容类反馈进行核验，对功能类反馈进行评估并择期上线，处理情况会记录在版本更新中。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">91次网对移动端阅读做了哪些适配？<span class="ico" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>页面采用移动端优先的响应式方案，按屏幕宽度设置多级断点，导航在窄屏下自动折叠，卡片网格随视口收缩为单列，图片统一限制最大宽度，避免横向滚动与内容溢出。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section>
+    <div class="wrap">
+      <div class="cta">
+        <h2>订阅91次网内容简报</h2>
+        <p>每期为你整理值得读的选题与更新说明，只保留必要信息，随时可以退出。</p>
+        <form class="cta-form" id="subscribeForm" novalidate>
+          <label class="sr-only" for="subEmail">输入邮箱订阅</label>
+          <input id="subEmail" type="email" placeholder="请输入常用邮箱" autocomplete="email">
+          <button class="btn btn-primary" type="submit">立即订阅</button>
+        </form>
+        <div class="form-msg" id="formMsg" role="status" aria-live="polite"></div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>91次网</h4>
+        <p>面向中文读者的内容资讯与阅读社区，持续更新频道看点、深度解读与社区互动，帮助读者在信息洪流中保持清晰的判断节奏。</p>
+      </div>
+      <div>
+        <h4>内容频道</h4>
+        <ul>
+          <li><a href="#topics">生活方式</a></li>
+          <li><a href="#topics">城市观察</a></li>
+          <li><a href="#topics">数字工具</a></li>
+          <li><a href="#topics">文化阅读</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>快速入口</h4>
+        <ul>
+          <li><a href="#insight">深度解读</a></li>
+          <li><a href="#articles">资讯速递</a></li>
+          <li><a href="#community">社区互动</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>关于</h4>
+        <ul>
+          <li><a href="#community">编辑说明</a></li>
+          <li><a href="#community">投稿入口</a></li>
+          <li><a href="#faq">内容规范</a></li>
+          <li><a href="#top">返回顶部</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <span>© 2026 91次网 · 内容资讯与阅读社区</span>
+      <span class="copy-line">
+        <button class="mini-btn" type="button" id="footCopy">复制链接</button>
+        <button class="mini-btn" type="button" id="footTop">回到顶部</button>
+      </span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function () {
+  'use strict';
+
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg) {
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function () {
+      toastEl.classList.remove('show');
+    }, 2200);
+  }
+
+  /* 1. 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function () {
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕' : '☰';
+  });
+  mainNav.addEventListener('click', function (e) {
+    if (e.target.tagName === 'A' && window.innerWidth <= 768) {
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded', 'false');
+      navToggle.textContent = '☰';
+    }
+  });
+
+  /* 2. 频道标签筛选 */
+  var filterBar = document.getElementById('filterBar');
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#cardGrid .card'));
+  var emptyBox = document.getElementById('filterEmpty');
+  var searchInput = document.getElementById('siteSearch');
+  var searchBtn = document.getElementById('searchBtn');
+  var currentFilter = 'all';
+  var currentTerm = '';
+
+  function applyFilter() {
+    var visible = 0;
+    cards.forEach(function (card) {
+      var cat = card.getAttribute('data-cat');
+      var text = card.textContent.toLowerCase();
+      var matchCat = currentFilter === 'all' || cat === currentFilter;
+      var matchTerm = !currentTerm || text.indexOf(currentTerm) !== -1;
+      var ok = matchCat && matchTerm;
+      card.style.display = ok ? '' : 'none';
+      if (ok) visible++;
+    });
+    emptyBox.classList.toggle('show', visible === 0);
+    if (currentTerm) {
+      showToast(visible > 0 ? '搜索到 ' + visible + ' 条相关内容' : '未找到匹配内容，请更换关键词');
+    }
+  }
+
+  filterBar.addEventListener('click', function (e) {
+    var chip = e.target.closest('.chip');
+    if (!chip) return;
+    Array.prototype.forEach.call(filterBar.querySelectorAll('.chip'), function (c) {
+      c.classList.remove('is-active');
+    });
+    chip.classList.add('is-active');
+    currentFilter = chip.getAttribute('data-filter');
+    applyFilter();
+  });
+
+  function runSearch() {
+    currentTerm = (searchInput.value || '').trim().toLowerCase();
+    applyFilter();
+  }
+  searchBtn.addEventListener('click', function () {
+    if (!(searchInput.value || '').trim()) {
+      showToast('请输入搜索关键词');
+      searchInput.focus();
+      return;
+    }
+    runSearch();
+  });
+  searchInput.addEventListener('keydown', function (e) {
+    if (e.key === 'Enter') {
+      e.preventDefault();
+      runSearch();
+    }
+  });
+
+  /* 3. 点赞与收藏状态切换 */
+  document.querySelectorAll('.like-btn').forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      var numEl = btn.querySelector('span');
+      var pressed = btn.getAttribute('aria-pressed') === 'true';
+      var num = parseInt(numEl.textContent, 10) || 0;
+      if (pressed) {
+        numEl.textContent = num - 1;
+        btn.setAttribute('aria-pressed', 'false');
+      } else {
+        numEl.textContent = num + 1;
+        btn.setAttribute('aria-pressed', 'true');
+        showToast('已点赞，感谢你的支持');
+      }
+    });
+  });
+
+  document.querySelectorAll('.fav-btn').forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      var pressed = btn.getAttribute('aria-pressed') === 'true';
+      btn.setAttribute('aria-pressed', pressed ? 'false' : 'true');
+      btn.textContent = pressed ? '☆ 收藏' : '★ 已收藏';
+      if (!pressed) showToast('已加入收藏，方便稍后回看');
+    });
+  });
+
+  var likeBigBtn = document.getElementById('likeBigBtn');
+  var likeBigNum = document.getElementById('likeBigNum');
+  likeBigBtn.addEventListener('click', function () {
+    var pressed = likeBigBtn.getAttribute('aria-pressed') === 'true';
+    var num = parseInt(likeBigNum.textContent, 10) || 0;
+    if (pressed) {
+      likeBigNum.textContent = num - 1;
+      likeBigBtn.setAttribute('aria-pressed', 'false');
+    } else {
+      likeBigNum.textContent = num + 1;
+      likeBigBtn.setAttribute('aria-pressed', 'true');
+      showToast('点赞成功，谢谢你的认可');
+    }
+  });
+
+  /* 4. 评论展开 */
+  var toggleComments = document.getElementById('toggleComments');
+  var comments = document.getElementById('comments');
+  toggleComments.addEventListener('click', function () {
+    var open = toggleComments.getAttribute('aria-expanded') === 'true';
+    if (open) {
+      comments.style.maxHeight = '0px';
+      toggleComments.setAttribute('aria-expanded', 'false');
+      toggleComments.textContent = '展开全部评论（3）';
+    } else {
+      comments.style.maxHeight = comments.scrollHeight + 'px';
+      toggleComments.setAttribute('aria-expanded', 'true');
+      toggleComments.textContent = '收起评论';
+    }
+  });
+
+  /* 5. FAQ 折叠 */
+  document.querySelectorAll('.faq-item').forEach(function (item) {
+    var q = item.querySelector('.faq-q');
+    q.addEventListener('click', function () {
+      var isOpen = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+    });
+  });
+
+  /* 6. 复制链接 Toast */
+  function copyLink() {
+    var url = window.location.href;
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(url).then(function () {
+        showToast('本页链接已复制到剪贴板');
+      }).catch(function () {
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    } else {
+      try {
+        var ta = document.createElement('textarea');
+        ta.value = url;
+        ta.style.position = 'fixed';
+        ta.style.opacity = '0';
+        document.body.appendChild(ta);
+        ta.select();
+        document.execCommand('copy');
+        document.body.removeChild(ta);
+        showToast('本页链接已复制到剪贴板');
+      } catch (err) {
+        showToast('复制失败，请手动复制地址栏链接');
+      }
+    }
+  }
+  document.getElementById('copyLinkBtn').addEventListener('click', copyLink);
+  document.getElementById('footCopy').addEventListener('click', copyLink);
+
+  /* 7. 投稿弹窗提示 */
+  document.getElementById('submitBtn').addEventListener('click', function () {
+    showToast('投稿请准备主题、正文与参考来源，作品将通过社区入口提交');
+  });
+
+  /* 8. 订阅表单 */
+  var form = document.getElementById('subscribeForm');
+  var formMsg = document.getElementById('formMsg');
+  var emailInput = document.getElementById('subEmail');
+  form.addEventListener('submit', function (e) {
+    e.preventDefault();
+    var val = (emailInput.value || '').trim();
+    var ok = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(val);
+    if (!ok) {
+      formMsg.textContent = '邮箱格式似乎不正确，请检查后再试。';
+      emailInput.focus();
+      return;
+    }
+    formMsg.textContent = '订阅成功，下一期简报将发送至 ' + val;
+    emailInput.value = '';
+    showToast('欢迎订阅91次网内容简报');
+  });
+
+  /* 9. 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  function scrollTopAction(e) {
+    if (e) e.preventDefault();
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  }
+  toTop.addEventListener('click', scrollTopAction);
+  document.getElementById('footTop').addEventListener('click', scrollTopAction);
+
+  var ticking = false;
+  window.addEventListener('scroll', function () {
+    if (ticking) return;
+    ticking = true;
+    window.requestAnimationFrame(function () {
+      if (window.pageYOffset > 520) {
+        toTop.classList.add('show');
+      } else {
+        toTop.classList.remove('show');
+      }
+      ticking = false;
+    });
+  });
+})();
+</script>
+</body>
+</html>
